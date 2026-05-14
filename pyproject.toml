@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "nano-mind"
+version = "0.1.0"
+description = "Collective org knowledge base for nano-eco — institutional memory shared across all agents."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nano-mind = "nano_mind.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nano_mind*"]
